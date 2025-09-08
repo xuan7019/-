@@ -1,0 +1,504 @@
+* {
+    /* 盒子居中 */
+    margin: 0 auto;
+}
+
+/* 删除a链接下划线 */
+a {
+    text-decoration: none;
+}
+
+.Navigation_bar_box_big {
+    width: 100%;
+    background-color: rgb(223, 97, 97);
+    position: sticky;
+    top: 0PX;
+    z-index: 1;
+}
+
+/* 导航栏盒子 */
+.Navigation_bar_box {
+    width: 1466px;
+    height: 60px;
+    background-color: rgb(223, 97, 97);
+
+
+}
+
+
+
+/* 导航栏 */
+.Navigation_bar {
+    background-color: rgb(223, 97, 97);
+    width: 180px;
+    height: 60px;
+    float: left;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+/* 导航栏字体的a链接 */
+.Navigation_bar a:hover {
+    color: rgb(230, 118, 137);
+    background-color: rgb(255, 255, 255);
+    height: 60px;
+    display: block;
+
+
+}
+
+/* 导航栏字体 */
+.Navigation_bar_font {
+    color: aliceblue;
+    text-align: center;
+    line-height: 50px;
+}
+
+/* 导航栏右侧 */
+.Navigation_bar_right {
+    background-color: rgb(223, 97, 97);
+    width: 100px;
+    height: 60px;
+    float: right;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+/* 精选 */
+.Selected_box {
+    width: 1466px;
+    height: 550px;
+    /* background-color: rgb(212, 127, 184); */
+
+
+}
+
+.Selected_title {
+    width: 1466px;
+    height: 40px;
+    font-size: 35px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    display: block;
+    margin: 10px 0px 0px 0px;
+
+}
+
+.Selected_title_font {
+    color: brown;
+    font-weight: 700;
+}
+
+.Selected_CHOICENESS {
+    width: 1466px;
+    height: 40px;
+    font-size: 35px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    display: block;
+    margin: 10px 0px 20px 0px;
+    color: #cccccc;
+}
+
+.Selected_more_box {
+
+    width: 1466px;
+    height: 40px;
+    /* background-color: blueviolet; */
+    font-size: 25px;
+}
+
+.Selected_more {
+    float: right;
+    color: #bbb4b4;
+}
+
+.Selected_left {
+    width: 466px;
+    height: 400px;
+    float: left;
+    /* background-color: blue; */
+    border-radius: 25px 25px 25px 25px;
+    margin: 0PX 0PX 0PX 50PX;
+    background-image: url(图片素材_3/108615373_p0_master1200.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    /* 相对定位 */
+    position: relative;
+    top: 0px;
+    left: 0px;
+
+
+}
+
+.Selected_right {
+    width: 874PX;
+    height: 400px;
+    float: right;
+    /* background-color: burlywood; */
+    margin: 0px 0px 0px 10px;
+}
+
+.Selected_right_u1 {
+    /* 487px 170px; */
+    width: 400px;
+    height: 170px;
+    /* background-color: aqua; */
+    float: left;
+    border-radius: 25px 25px 25px 25px;
+    background-image: url(图片素材_2/nlxeu_2.jpg);
+    /* background-size: 487px 170px; */
+    background-size: 100% 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0px 40px 0px 0px;
+}
+
+.Selected_right_u2 {
+    width: 400px;
+    height: 170px;
+    /* background-color: aqua; */
+    float: left;
+    border-radius: 25px 25px 25px 25px;
+    background-image: url(图片素材_2/鬼刀.jpg);
+    background-size: 430px 360px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Selected_right_u3 {
+    width: 400px;
+    height: 170px;
+    /* background-color: aqua; */
+    float: left;
+    border-radius: 25px 25px 25px 25px;
+    background-image: url(图片素材_2/nlxeu——4.jpg);
+    background-size: 520px 260px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 50px 40px 0px 0px;
+    display: block;
+}
+
+.Selected_right_u4 {
+    width: 400px;
+    height: 170px;
+    /* background-color: aqua; */
+    float: left;
+    border-radius: 25px 25px 25px 25px;
+    background-image: url(图片素材/女仆.jpeg.crdownload);
+    background-size: 500px 250px;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 50px 40px 0px 0px;
+    margin: 50px 0px 0px 0px;
+    display: block;
+    /* 相对定位 */
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+
+.Selected_right_author {
+    color: rgb(226, 51, 27);
+    position: relative;
+    top: 80%;
+    left: 5%;
+}
+
+.Selected_left_author {
+    color: rgb(226, 51, 27);
+    position: relative;
+    top: 90%;
+    left: 5%;
+}
+
+
+
+
+
+/* 原创 */
+.Original_box {
+    width: 1466px;
+    height: 900px;
+    /* background-color: aqua; */
+}
+
+.Original_A1,
+.Original_A2,
+.Original_A3,
+.Original_A4,
+.Original_A5,
+.Original_A6,
+.Original_A7,
+.Original_A8 {
+    width: 356px;
+    height: 360.14px;
+    /* background-color: blueviolet; */
+    float: left;
+    display: block;
+    margin: 10px 10px 0px 0px;
+}
+
+.Original_B1,
+.Original_B2,
+.Original_B3,
+.Original_B4,
+.Original_B5,
+.Original_B6,
+.Original_B7,
+.Original_B8 {
+    width: 350PX;
+    height: 200PX;
+    background-color: rgb(184, 118, 19);
+    border-radius: 35px;
+    background-size: 100% 350px;
+}
+
+.Original_B1 {
+    background-image: url(图片素材/KRSK.jpg);
+}
+
+.Original_B2 {
+    background-image: url(图片素材/C\ H\ A\ I\ N.jpg);
+}
+
+.Original_B3 {
+    background-image: url(图片素材/S\ L\ E\ E\ P\ I\ N\ G.jpg);
+}
+
+.Original_B4 {
+    background-image: url(图片素材/董瑶\ .jpg);
+}
+
+.Original_B5 {
+    background-image: url(图片素材/安达与岛村.jpg);
+}
+
+.Original_B6 {
+    background-image: url(图片素材/M\ A\ I\ D.jpg);
+}
+
+.Original_B7 {
+    background-image: url(图片素材/E\ Y\ E\ \(Timelapse\).jpg);
+}
+
+.Original_B8 {
+    background-image: url(图片素材/logo.jpg);
+}
+
+.Original_C1 {
+    width: 100%;
+    font-size: 25px;
+    /* background-color: aqua; */
+}
+
+.Original_C2 {
+
+    color: #bbb4b4;
+    /* background-color: rgb(8, 8, 8); */
+    display: block;
+    padding: 5px;
+}
+
+.Original_C3 {
+    /* background-color: aqua; */
+    font-size: 20px;
+}
+
+.Original_C4 {
+    width: 100%;
+    /* background-color: cadetblue; */
+        border-top-style: solid;
+            border-width: thin;
+}
+
+
+.Original_C4 img {
+    border-radius: 50px;
+    float: left;
+}
+
+.Original_C5 {
+    font-size: 20px;
+    padding: 17px 0px 0px 20px;
+    display: block;
+    float: left;
+}
+
+
+/* 同人 */
+.FELLOW_MAN_box {
+    width: 1466px;
+    height: 900px;
+    /* background-color: aqua; */
+}
+
+
+.FELLO_MAN_A1,
+.FELLO_MAN_A2,
+.FELLO_MAN_A3,
+.FELLO_MAN_A4,
+.FELLO_MAN_A5,
+.FELLO_MAN_A6,
+.FELLO_MAN_A7,
+.FELLO_MAN_A8 {
+    width: 356px;
+    height: 360.14px;
+    /* background-color: blueviolet; */
+    float: left;
+    display: block;
+    margin: 10px 10px 0px 0px;
+}
+
+.FELLO_MAN_B1,
+.FELLO_MAN_B2,
+.FELLO_MAN_B3,
+.FELLO_MAN_B4,
+.FELLO_MAN_B5,
+.FELLO_MAN_B6,
+.FELLO_MAN_B7,
+.FELLO_MAN_B8 {
+    width: 350PX;
+    height: 200PX;
+    /* background-color: rgb(184, 118, 19); */
+    border-radius: 35px;
+    background-size: 100% 350px;
+}
+
+
+.FELLO_MAN_B1 {
+    background-image: url(图片素材_2/nlxeu_1.jpg);
+}
+
+.FELLO_MAN_B2 {
+    background-image: url(图片素材_2/nlxeu_3.jpg);
+}
+
+.FELLO_MAN_B3 {
+    background-image: url(图片素材/魔神の手.jpg);
+}
+
+.FELLO_MAN_B4 {
+    background-image: url(图片素材/玛琪玛.jpg);
+}
+
+.FELLO_MAN_B5 {
+    background-image: url(图片素材/安达与岛村.jpg);
+}
+
+.FELLO_MAN_B6 {
+    background-image: url(图片素材_2/nlxeu——4.jpg);
+}
+
+.FELLO_MAN_B7 {
+    background-image: url(图片素材_2/nlxeu_2.jpg);
+}
+
+.FELLO_MAN_B8 {
+    background-image: url(图片素材/NIXEU.jpg);
+}
+
+
+
+
+
+
+
+.VISUALIZER_box {
+    width: 1466px;
+    height: 900px;
+}
+
+.VISUALIZER_tb_promo {
+    width: 1466px;
+    height: 500px;
+    background-image: url(图片素材/saiji\ .jpg);
+    position: relative;
+}
+
+.VISUALIZER_author {
+    font-size: 25px;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    color: rgb(235, 226, 226);
+    position: absolute;
+    top: 90%;
+}
+
+.VISUALIZER_prev-left {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+}
+
+.VISUALIZER_ptev-right {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+}
+
+
+
+.VISUALIZER {
+    width: 100%;
+    height: 350PX;
+}
+
+
+.VISUALIZER_author-A1 {
+    width: 350px;
+    height: 140px;
+    background-color: rgb(225, 225, 226);
+    float: left;
+    display: block;
+    margin: 20px 0px 10px 10px;
+
+
+}
+
+.VISUALIZER_author_Image_A1 {
+    border-radius: 100% 100% 100% 100%;
+    background-size: 100% 100%;
+    float: left;
+    margin: 0px 10px 0px 0px;
+    display: block;
+    margin-top: 20px;
+}
+
+.VISUALIZER_author_B1 {
+    float: left;
+    font-size: 30px;
+    padding: 0px 0px 10px 40px;
+}
+
+.like {
+    font-size: 30px;
+    float: left;
+    margin: 0px 0px 40px 40px;
+    display: block;
+}
+
+
+
+.VISUALIZER_author-A1,
+.VISUALIZER_author-A2,
+.VISUALIZER_author-A3,
+.VISUALIZER_author-A4,
+.VISUALIZER_author-A5,
+.VISUALIZER_author-A6,
+.VISUALIZER_author-A7,
+.VISUALIZER_author-A8 {
+    width: 350px;
+    height: 140px;
+    background-color: rgb(225, 225, 226);
+    float: left;
+    display: block;
+    margin: 20px 0px 10px 10px;
+}
